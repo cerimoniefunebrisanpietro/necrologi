@@ -322,4 +322,34 @@ permalink: /index.html
   .site-header .sp-wordmark__kicker{font-size:clamp(10px,.65vw,16px)}
   .top-strip .top-strip__inner{font-size:clamp(.8rem,.72vw,1.05rem)}
 }
+
+/* Readable typography in the lower sections and the footer of the homepage. */
+.sp-home .guide-home .guide-card h3{font-size:clamp(1.55rem,1.7vw,2.4rem);line-height:1.25;font-weight:600;margin:12px 0 10px}
+.sp-home .guide-home .guide-card p{font-size:clamp(1.08rem,1.12vw,1.65rem);line-height:1.55;color:#39493f}
+.sp-home .guide-home .guide-card span{font-size:clamp(1rem,.95vw,1.25rem);width:clamp(38px,2.3vw,54px);height:clamp(38px,2.3vw,54px)}
+.sp-home .guide-home .guide-card{padding:clamp(22px,1.5vw,40px);min-height:0;display:flex;flex-direction:column;align-items:flex-start}
+.sp-home .guide-home .guide-card--cta{background:#0b4534;border-color:#c3a265;color:#fff}
+.sp-home .guide-home .guide-card--cta h3,.sp-home .guide-home .guide-card--cta p{color:#fff}
+.sp-home .guide-home .guide-card--cta span{background:#e8c67f;color:#16372a}
+.sp-home .guide-home .section-head p:last-child{font-size:clamp(1.1rem,1.08vw,1.6rem);line-height:1.55}
+.site-footer .footer-grid>div:not(:first-child)>strong{font-size:clamp(1.2rem,1.15vw,1.75rem);line-height:1.3;margin-bottom:12px}
+.site-footer .footer-grid>div:not(:first-child)>p,.site-footer .footer-brand>p{font-size:clamp(1.08rem,1.08vw,1.65rem);line-height:1.6;color:#edf1ec;max-width:620px}
+.site-footer a{overflow-wrap:anywhere}
+.site-footer .footer-bottom{font-size:clamp(.95rem,.83vw,1.25rem);line-height:1.5;color:#e3eae5}
+@media(min-width:1280px){
+  .sp-home .guide-home .guide-card{min-height:clamp(185px,9vw,250px)}
+  .sp-home .guide-home .section-head{max-width:1100px}
+  .sp-home .guide-home .section-head h2,.sp-home .obituaries-home .section-head h2{font-size:clamp(2.6rem,2.9vw,4rem)}
+  .sp-home .home-necro-card h3{font-size:clamp(1.45rem,1.45vw,2.05rem);line-height:1.25}
+  .sp-home .home-necro-card p,.sp-home .home-necro-card a{font-size:clamp(1.05rem,.95vw,1.4rem);line-height:1.5}
+  .sp-home .memory-card strong{font-size:clamp(1.5rem,1.5vw,2.1rem)}
+  .sp-home .sp-colleghi-band h2,.sp-home .memory-today-intro h2{max-width:1000px;font-size:clamp(2.1rem,2.35vw,3.35rem)}
+  .sp-home .sp-colleghi-band p:not(.sp-colleghi-band__eyebrow),.sp-home .memory-today-intro p:not(.eyebrow),.sp-home .sp-office p,.sp-home .contact-band p:not(.eyebrow){font-size:clamp(1.15rem,1.05vw,1.6rem);max-width:900px;line-height:1.55}
+  .sp-home .sp-colleghi-band__link,.sp-home .memory-today-link,.sp-home .memory-today-empty a,.sp-home .memory-today-card a{font-size:clamp(1.05rem,.95vw,1.4rem);line-height:1.4}
+  .sp-home .sp-colleghi-band__eyebrow,.sp-home .eyebrow{font-size:clamp(.8rem,.72vw,1.05rem)}
+  .sp-home .memory-today-empty p,.sp-home .memory-today-card h3{font-size:clamp(1.3rem,1.3vw,1.8rem);max-width:550px}
+  .site-footer .sp-wordmark__name{font-size:clamp(2.25rem,2.1vw,3.6rem)}
+  .site-footer .sp-wordmark__kicker{font-size:clamp(.7rem,.65vw,1rem)}
+  .site-footer .footer-brand>p{margin-top:16px}
+}
 </style>
