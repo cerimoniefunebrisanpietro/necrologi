@@ -4,5 +4,5 @@ eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{% for item in collections.all %}{% if item.url %}<url><loc>https://cerimoniefunebrisanpietro.it{{ item.url }}</loc></url>{% endif %}{% endfor %}
+{% for item in collections.all %}{% if item.url and item.url != "/admin/" and item.url != "/grazie/" and item.data.pubblicato != false %}<url><loc>https://cerimoniefunebrisanpietro.it{{ item.url | escape }}</loc></url>{% endif %}{% endfor %}
 </urlset>

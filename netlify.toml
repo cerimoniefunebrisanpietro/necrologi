@@ -15,3 +15,14 @@ from = "https://cerimoniefunebrisanpietro.netlify.app/*"
 to = "https://cerimoniefunebrisanpietro.it/:splat"
 status = 301
 force = true
+
+# Pagine operative: accessibili normalmente, ma non destinate alla ricerca.
+[[headers]]
+for = "/admin/*"
+[headers.values]
+X-Robots-Tag = "noindex"
+
+[[headers]]
+for = "/grazie/*"
+[headers.values]
+X-Robots-Tag = "noindex"
