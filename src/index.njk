@@ -277,4 +277,49 @@ permalink: /index.html
 @media(max-width:980px){.sp-home .sp-local-wrap{width:min(940px,100% - 40px)}.sp-home .sp-local-hero__grid{gap:26px}.sp-home .sp-local-photo--duomo{height:350px}.sp-home .sp-local-photo--secondo{height:145px;width:48%}.sp-home .sp-local-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:740px){.sp-home .sp-local-hero{padding:34px 0 16px}.sp-home .sp-local-hero__grid{grid-template-columns:1fr;gap:28px}.sp-home .sp-local-hero h1{font-size:clamp(2.45rem,9vw,3.6rem)}.sp-home .sp-local-photo--duomo{height:310px;margin-right:15px}.sp-home .sp-local-photo--secondo{height:132px;width:43%}.sp-home .sp-local-offer__grid{grid-template-columns:1fr;gap:16px}.sp-home .sp-local-offer__details{border-left:0;border-top:1px solid #d0bb92;padding:16px 0 0}.sp-home .sp-local-credit{text-align:left}.sp-home .sp-local-services{padding:38px 0}.sp-home .sp-local-card-grid{gap:14px}.sp-home .sp-local-card img{height:150px}.sp-home .sp-local-card>div{padding:15px}}
 @media(max-width:480px){.sp-home .sp-local-wrap{width:calc(100% - 30px)}.sp-home .sp-local-hero__copy .sp-local-actions{flex-direction:column;align-items:stretch}.sp-home .sp-local-photo--duomo{height:250px}.sp-home .sp-local-photo--secondo{width:47%;height:118px}.sp-home .sp-local-photo figcaption{font-size:.73rem;padding:6px}.sp-home .sp-local-card-grid{grid-template-columns:1fr}.sp-home .sp-local-card img{height:200px}.sp-home .sp-local-service-more{justify-content:flex-start}.sp-home .sp-local-btn{max-width:100%}}
+
+/* Homepage: use the space available on desktop and ultra-wide screens.
+   These selectors only affect this page; tablet and mobile retain their layouts. */
+@media(min-width:1280px){
+  .sp-home .sp-local-wrap,.sp-home .container,.site-header .nav,.top-strip .container,.site-footer .container{width:min(94%,2560px);max-width:none;margin-inline:auto}
+  .sp-home .sp-local-hero{padding:clamp(38px,2.4vw,60px) 0 16px}
+  .sp-home .sp-local-hero__grid{grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:clamp(42px,3.2vw,90px)}
+  .sp-home .sp-local-hero h1{font-size:clamp(3.35rem,4vw,6.25rem)}
+  .sp-home .sp-local-kicker{font-size:clamp(.77rem,.65vw,1.05rem)}
+  .sp-home .sp-local-motto{font-size:clamp(1.9rem,2.4vw,3rem)}
+  .sp-home .sp-local-lead{max-width:min(100%,900px);font-size:clamp(1.12rem,1.05vw,1.65rem);line-height:1.55}
+  .sp-home .sp-local-btn{font-size:clamp(.94rem,.85vw,1.3rem);padding:clamp(12px,.85vw,20px) clamp(19px,1.4vw,32px)}
+  .sp-home .sp-local-address{font-size:clamp(.82rem,.75vw,1.1rem)}
+  .sp-home .sp-local-photo--duomo{height:clamp(400px,24vw,680px);margin-right:clamp(28px,2vw,56px)}
+  .sp-home .sp-local-photo--secondo{height:clamp(170px,10.5vw,290px)}
+  .sp-home .sp-local-photo figcaption{font-size:clamp(.86rem,.75vw,1.15rem)}
+  .sp-home .sp-local-credit{font-size:clamp(.7rem,.6vw,.95rem)}
+  .sp-home .sp-local-offer__grid{gap:clamp(30px,3.5vw,96px)}
+  .sp-home .sp-local-offer h2{font-size:clamp(1.75rem,1.65vw,2.65rem)}
+  .sp-home .sp-local-price strong{font-size:clamp(3rem,3.7vw,5.25rem)}
+  .sp-home .sp-local-offer__details p{font-size:clamp(1.03rem,.95vw,1.4rem);max-width:1060px}
+  .sp-home .sp-local-services{padding:38px 0 48px}
+  .sp-home .sp-local-section-head{max-width:1050px;margin-bottom:26px}
+  .sp-home .sp-local-section-head h2{font-size:clamp(2.6rem,2.9vw,4rem)}
+  .sp-home .sp-local-section-head p{font-size:clamp(1.05rem,.93vw,1.35rem)}
+  .sp-home .sp-local-card-grid{gap:clamp(22px,1.6vw,42px)}
+  .sp-home .sp-local-card img{height:clamp(188px,13vw,330px)}
+  .sp-home .sp-local-card>div{padding:clamp(19px,1.25vw,32px)}
+  .sp-home .sp-local-card h3{font-size:clamp(1.46rem,1.45vw,2.05rem)}
+  .sp-home .sp-local-card p{font-size:clamp(1rem,.88vw,1.3rem)}
+  .sp-home .sp-local-card a,.sp-home .sp-local-service-more a{font-size:clamp(.91rem,.8vw,1.15rem)}
+  .sp-home .home-necro-grid{gap:clamp(20px,1.4vw,38px)}
+  .sp-home .home-necro-card img{height:clamp(230px,15vw,390px)}
+  .sp-home .sp-office-photo img{max-height:clamp(455px,25vw,650px)}
+  .sp-home .contact-band__grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+@media(min-width:1500px){
+  .site-header .nav{display:flex;flex-wrap:nowrap;justify-content:space-between;gap:clamp(24px,3vw,75px);padding:16px 0}
+  .site-header .menu{flex:1 1 0;width:auto;min-width:0;margin:0;padding:0;border:0;justify-content:space-between;gap:clamp(8px,.65vw,20px)}
+  .site-header .menu>a,.site-header .menu-group>summary,.site-header .quick-tools>a,.site-header .language-switch a{font-size:clamp(14px,.78vw,21px)!important}
+  .site-header .quick-tools .primary-tool,.site-header .language-switch a{font-size:clamp(13px,.74vw,20px)!important}
+  .site-header .sp-wordmark__name{font-size:clamp(2.4rem,2.25vw,3.6rem)}
+  .site-header .sp-wordmark__kicker{font-size:clamp(10px,.65vw,16px)}
+  .top-strip .top-strip__inner{font-size:clamp(.8rem,.72vw,1.05rem)}
+}
 </style>
