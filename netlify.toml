@@ -26,3 +26,10 @@ X-Robots-Tag = "noindex"
 for = "/grazie/*"
 [headers.values]
 X-Robots-Tag = "noindex"
+
+# Il servizio di tanatoestetica sostituisce la precedente pagina.
+[[redirects]]
+from = "/sartoria-funeraria-asti/*"
+to = "/tanatoestetica-asti/"
+status = 301
+force = true
